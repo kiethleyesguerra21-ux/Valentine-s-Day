@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- IMPORTANT FOR PHONE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Happy Valentine’s Day ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", sans-serif;
+      color: #5a1a1a;
+      padding: 20px; /* space sa phone edges */
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      width: 100%;
+      max-width: 600px;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    h1 {
+      color: #e63946;
+      margin-bottom: 15px;
+      font-size: 26px;
+    }
+
+    h2 {
+      color: #d62828;
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 18px;
+      text-align: left; /* mas comfy basahin sa phone */
+    }
+
+    strong {
+      display: block;
+      margin: 15px 0;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 14px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      min-width: 130px;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+
+    .yes {
+      background: #e63946;
+      color: white;
+    }
+
+    .no {
+      background: #ccc;
+      color: #333;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .hearts {
+      font-size: 26px;
+      margin: 20px 0 10px;
+    }
+
+    /* EXTRA: mas maliit pa pag super small phone */
+    @media (max-width: 360px) {
+      h1 {
+        font-size: 22px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Happy Valentine’s Day ❤️</h1>
+
+    <p>
+      Hii baby ko, happy Valentine’s Sana po magustuhan mo ito. Ginawa ko po ito para sayo.
+      Hindi po kasi ako magaling gumawa ng love letter, kaya naisipan ko na lang na gawan ka nito.
+      Sorry po baby hindi kasi ako magaling sa mga letter-letter.
+    </p>
+
+    <p>
+      Gusto ko lang po sabihin na maraming salamat kasi nakilala kita.
+      Sana po wag po ikaw sumuko, kaya po natin ’to.
+      Mag-stay lang po tayo sa isa’t isa.
+    </p>
+
+    <p>
+      Ito ang una nating Valentine’s Day pero hindi tayo magkasama.
+      Medyo nakakalungkot lang kasi Valentine’s Day pero hindi tayo magkasama.
+    </p>
+
+    <p>
+      Sorry po kung hindi kita mabibigyan ng bulaklak o chocolate,
+      pero sana po magustuhan mo baby ko.
+    </p>
+
+    <strong>
+      baka po kasi may ibang mag-aya sayo baby,
+      unahan ko na po sila 😌
+    </strong>
+
+    <h2>Will you be my Valentine? 💘</h2>
+
+    <div class="buttons">
+      <button class="yes" onclick="sayYes()">Yes 💕</button>
+      <button class="no" onclick="sayNo()">No 🙈</button>
+    </div>
+
+    <div id="response" class="hidden">
+      <div class="hearts">💖💖💖</div>
+      <p>
+        I love you baby ko. Palagi.
+        Mahal na mahal po kita.
+        Lagi mo pong tandaan na andito lang po ako para sayo.
+        Ready po akong makinig sa mga rant mo baby.
+        Kung tatampo po ikw, magsabi ka lang po.
+      </p>
+      <p><strong>I love you. ❤️</strong></p>
+    </div>
+  </div>
+
+  <script>
+    function sayYes() {
+      document.getElementById("response").classList.remove("hidden");
+    }
+
+    function sayNo() {
+      alert("Baby bawal po mag no 😅 pindutin mo po yung YES 💕");
+    }
+  </script>
+</body>
+</html>
